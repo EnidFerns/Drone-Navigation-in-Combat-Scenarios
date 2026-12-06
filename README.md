@@ -2,6 +2,18 @@
 
 This project implements a 3D drone simulation environment with obstacle avoidance and combat capabilities, trained using Soft Actor-Critic (SAC) reinforcement learning.
 
+## Academic Context & Individual Contribution
+
+This project was completed as part of the Reinforcement Learning module of the MSc Data Science programme at the University of Bath (2024–2025), in a team of six.
+
+My individual contributions included:
+
+- Independently benchmarking SAC, TD3 and DDPG on the Pendulum-v1 environment.
+- Conducting learning-rate sensitivity experiments and analysing learning curves.
+- Contributing to the group's simulation and reinforcement learning implementation.
+- Using Docker and the university's HEX GPU Cloud for computationally intensive experiments.
+- Independently authoring the complete 11-page technical report, including the literature review, methodology, experimental analysis, discussion and critical reflection.
+
 ## Project Overview
 
 The simulation features:
@@ -21,9 +33,6 @@ The simulation features:
 - Gym
 - Stablebaselines (for comparing algorithms - algorithm_comparison_pendulum/compare.py)
 
-## Installation
-
-
 ## Folder Structure
 
 - `Env.py` - The drone environment implementation using PyBullet
@@ -31,8 +40,8 @@ The simulation features:
 - `train.py` - Training script for the drone agent
 - `comparison_test.py` - Script to compare trained vs untrained agents
 - `curve.py` - Utility to generate learning curves from training data
-- `lr_comparisson.py` - To plot and compare the SAC agents training over different learning rates
-- `algorithm_comparisson_pendulum\compare.py` - To plot the training of agents - DDPG, TD3 and SAC - using stable baselines tool
+- `lr_comparison.py` - To plot and compare the SAC agents training over different learning rates
+- `algorithm_comparison_pendulum\compare.py` - To plot the training of agents - DDPG, TD3 and SAC - using stable baselines tool
 
 ## Running the Code
 
